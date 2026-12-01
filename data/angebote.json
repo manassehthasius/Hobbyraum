@@ -1059,7 +1059,9 @@
    "nutzung": null,
    "hinweise": "Per 1. April 2027 vermieten wir einen einfachen, aber charmanten Büroraum an bester Lage in der Altstadt.  \n  \nDer Raum eignet sich ideal als kleines Büro oder als Behandlungsraum für Dienstleistungen wie Massagen, Kosmetik, Nageldesign oder Fusspflege. Das eigene WC bietet zusätzlichen Komfort und macht den Raum zu einem praktischen Standort für Ihre Geschäftsidee.  \n  \nDie attraktive Lage mitten",
    "frage": "Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.",
-   "publiziert": "2026-10-21"
+   "publiziert": "2026-10-21",
+   "offline": true,
+   "offline_seit": "2026-12-01T09:08:29+00:00"
   },
   {
    "id": "flatfox:86554261",
