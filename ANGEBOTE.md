@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**46 Angebote** (33 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**47 Angebote** (34 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -24,6 +24,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 |---|---|---|---|---|---|---|---|
 | 🆕 neu · 🔌 offline | **Wieshofstrasse 85, 8408 Winterthur**<br>Bastelraum<br><sub></sub> | CHF 100 | 12 | 2.5 | sofort | Wohngut GmbH<br>[Kontaktformular](https://flatfox.ch/de/listing/86548133/submit/) | [Inserat](https://flatfox.ch/de/86548133/) |
 | 🆕 neu | **Archhöfe (Büro/ Praxis), 8400 Winterthur**<br>Brauchen Sie mehr Platz?<br><sub></sub> | CHF 120 | 12 | 1.0 | sofort | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/85844696/submit/) | [Inserat](https://flatfox.ch/de/85844696/) |
+| 🆕 neu | **Weizackerstr. 6, 8405 Winterthur**<br>beheizter Bastelraum<br><sub></sub> | CHF 120 | 14 | 4.4 | nach Vereinbarung | Migros-Pensionskasse<br>[Kontaktformular](https://flatfox.ch/de/listing/86251563/submit/) | [Inserat](https://flatfox.ch/de/86251563/) |
 | 🆕 neu | **Holzlegistr. 24, 8408 Winterthur**<br>Bastel- Hobbyraum zu vermieten<br><sub></sub> | CHF 135 | 18 | 2.2 | nach Vereinbarung | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86587996/submit/) | [Inserat](https://flatfox.ch/de/86587996/) |
 | ⬜ offen | **Else-Züblin-Strasse 76, 8404 Winterthur (Neuhegi)**<br>Lagerraum 10.9 m², 24/7 zugänglich<br><sub>Lagerraum mit Steckdosen – Hobbynutzung anfragen</sub> | CHF 155<br><sub>CHF 155 inkl. NK und MWST, Depot CHF 500</sub> | 10.9 | 3.4 | sofort | Allianz Suisse Immobilien AG<br>[Kontaktformular](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) | [Inserat](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) |
 | 🆕 neu | **Dorfstrasse 75, 8424 Embrach**<br>4m2 Kellerabteil Embrach - Dorfstrasse<br><sub></sub> | CHF 165 | 4.0 | 9.5 | ? | Swiss Property Management AG<br>[Kontaktformular](https://storabble.com/en/listing/4m2-kellerabteil-embrach-dorfstrasse-23664) | [Inserat](https://storabble.com/en/listing/4m2-kellerabteil-embrach-dorfstrasse-23664) |
@@ -113,6 +114,12 @@ Der Raum verfügt über ein Fenster mit Tageslichteinfall, einen Betonboden sowi
 Attraktive Lagerflächen im 2. UG um 12 m2. Hervorzuheben ist die optimale Erschliessung an den öffentlichen Verkehr, Parkplätze in der Tiefgarage können dazu gemietet werden.   
   
 Der Archhof nahe dem Bahnhof Winterthur ist ein moderner Bau. Darin vermieten wir Lagerräume in diversen Grössen um 12m2 a
+- **Weizackerstr. 6, 8405 Winterthur** – Wir vermieten an der Weizackerstrasse 2-6 in Winterthur **per sofort oder nach Vereinbarung** einen beheizten Bastelraum.   
+  
+**Bastelraum (ca. 14m2)**   
+**Mietzins CHF 120.00 / monatlich**   
+  
+Für eine Besichtigung können Sie unseren Hauswart, Herr Melchioretto, Tel. 052 233 29 92 kontaktieren. Erreichbar: Montag bis Freitag, 08.00 - 12.00 und 13.00 - 17.00 Uhr.
 - **Holzlegistr. 24, 8408 Winterthur** – \- Bastelraum in Wohnüberbauung   
 \- Strom vorhanden
 - **Wülflingerstrasse 172, 8408 Winterthur** – Genaue Inserate-ID nicht eindeutig – in der Comparis-Liste nach «Wülflingerstrasse 172» suchen.
