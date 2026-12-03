@@ -825,7 +825,9 @@
    "nutzung": "Lagerraum mit Steckdosen – Hobbynutzung anfragen",
    "hinweise": "Eigener Schlüssel, 24/7 Zugang, mehrere Steckdosen, 3.1 m Raumhöhe, Lift, Parkplatz. Mindestmiete 2 Wochen, online mietbar.",
    "frage": "Ist der 10.9-m²-Lagerraum an der Else-Züblin-Strasse 76 noch frei? Ich würde dort gerne ruhige Bastelarbeiten machen – ist das erlaubt?",
-   "publiziert": null
+   "publiziert": null,
+   "offline": true,
+   "offline_seit": "2026-12-03T15:33:00+00:00"
   },
   {
    "id": "homegate:hard4",
