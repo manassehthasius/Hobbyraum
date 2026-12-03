@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**47 Angebote** (34 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**48 Angebote** (35 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -26,6 +26,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | 🆕 neu | **Archhöfe (Büro/ Praxis), 8400 Winterthur**<br>Brauchen Sie mehr Platz?<br><sub></sub> | CHF 120 | 12 | 1.0 | sofort | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/85844696/submit/) | [Inserat](https://flatfox.ch/de/85844696/) |
 | 🆕 neu | **Weizackerstr. 6, 8405 Winterthur**<br>beheizter Bastelraum<br><sub></sub> | CHF 120 | 14 | 4.4 | nach Vereinbarung | Migros-Pensionskasse<br>[Kontaktformular](https://flatfox.ch/de/listing/86251563/submit/) | [Inserat](https://flatfox.ch/de/86251563/) |
 | 🆕 neu | **Holzlegistr. 24, 8408 Winterthur**<br>Bastel- Hobbyraum zu vermieten<br><sub></sub> | CHF 135 | 18 | 2.2 | nach Vereinbarung | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86587996/submit/) | [Inserat](https://flatfox.ch/de/86587996/) |
+| 🆕 neu | **St. Gallerstrasse 64, 8352 Elsau**<br>Flexible Lagerräume für jeden Bedarf<br><sub></sub> | CHF 150 | ? | 5.8 | 2027-02-01 | BlatterIMMO AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86606974/submit/) | [Inserat](https://flatfox.ch/de/86606974/) |
 | ⬜ offen · 🔌 offline | **Else-Züblin-Strasse 76, 8404 Winterthur (Neuhegi)**<br>Lagerraum 10.9 m², 24/7 zugänglich<br><sub>Lagerraum mit Steckdosen – Hobbynutzung anfragen</sub> | CHF 155<br><sub>CHF 155 inkl. NK und MWST, Depot CHF 500</sub> | 10.9 | 3.4 | sofort | Allianz Suisse Immobilien AG<br>[Kontaktformular](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) | [Inserat](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) |
 | 🆕 neu | **Dorfstrasse 75, 8424 Embrach**<br>4m2 Kellerabteil Embrach - Dorfstrasse<br><sub></sub> | CHF 165 | 4.0 | 9.5 | ? | Swiss Property Management AG<br>[Kontaktformular](https://storabble.com/en/listing/4m2-kellerabteil-embrach-dorfstrasse-23664) | [Inserat](https://storabble.com/en/listing/4m2-kellerabteil-embrach-dorfstrasse-23664) |
 | ⬜ offen · 🔌 offline | **Alte Winterthurerstrasse 210, 8309 Nürensdorf**<br>Zusätzlicher Stauraum in Nürensdorf - Hobbyraum zu vermieten<br><sub>Hobbyraum (ausdrücklich), «ideal als Stauraum»</sub> | CHF 170 | 11 | 6.5 | sofort | Madeleine Kobelt Immobilien AG<br>☎ 044 833 63 27<br>[Kontaktformular](https://flatfox.ch/de/listing/86482615/submit/) | [Inserat](https://flatfox.ch/de/86482615/) |
@@ -124,6 +125,9 @@ Für eine Besichtigung können Sie unseren Hauswart, Herr Melchioretto, Tel. 052
 \- Strom vorhanden
 - **Wülflingerstrasse 172, 8408 Winterthur** – Genaue Inserate-ID nicht eindeutig – in der Comparis-Liste nach «Wülflingerstrasse 172» suchen.
 - **Ibergstrasse 93, 8405 Winterthur (Seen)** – Unbeheizt, keine Parkplätze, Strom und Licht vorhanden.
+- **St. Gallerstrasse 64, 8352 Elsau** – Wir bieten Lagerräume von 1 m² bis 40 m² bei einer Raumhöhe von ca. 2,70 m. Dank der verschiedenen Raumgrössen finden Sie bei uns die passende Lösung für Ihren individuellen Platzbedarf. Sollte sich Ihr Bedarf ändern, können Sie - je nach Verfügbarkeit - jederzeit in einen grösseren oder kleineren Lagerraum wechseln.   
+  
+Das MY-DEPOSIT.CH Lagerzentrum befindet sich in stadtnaher Lage und ist sch
 - **Else-Züblin-Strasse 76, 8404 Winterthur (Neuhegi)** – Eigener Schlüssel, 24/7 Zugang, mehrere Steckdosen, 3.1 m Raumhöhe, Lift, Parkplatz. Mindestmiete 2 Wochen, online mietbar.
 - **Dorfstrasse 75, 8424 Embrach** – Wir vermieten ein 4.0m2 grosses Kellerabteil an der Dorfstrasse 75 in Embrach. Das Abteil liegt im 1. Untergeschoss und ist mit Holzlatten abgetrennt. 4.0m2 für monatlich CHF 165.00 (INKLUSIVE Nebenkosten und Mehrwertsteuer) Deckenhöhe von 2.61m. Das Abteil ist 1.46 m breit und 2.97 m lang. Vor dem Haus können Sie auf den Kundenparkplätzen kurz ein- und ausladen. Ins Untergeschoss gelangen Sie mit
 - **Alte Winterthurerstrasse 210, 8309 Nürensdorf** – 11 m² im 1. UG, Nürensdorf (6.5 km). CHF 150 netto + 20 NK.
