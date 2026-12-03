@@ -57,7 +57,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | Status | Objekt | Preis/Mt. | m² | km | Verfügbar | Anbieter / Kontakt | Link |
 |---|---|---|---|---|---|---|---|
 | ⬜ offen | **Konradstr. 1, 8400 Winterthur**<br>Büroraum direkt am Bahnhof Winterthur<br><sub>Büroraum («stille Arbeiten»)</sub> | CHF 360 | 10 | 0.4 | 2027-02-01 | Wincasa AG (Inserat ohne Firmenname)<br>[Kontaktformular](https://flatfox.ch/de/listing/86180557/submit/) | [Inserat](https://flatfox.ch/de/86180557/) |
-| ⬜ offen | **Schlachthofstrasse 19, 8406 Winterthur**<br>Bereit für Ihren Neustart ! Ausgebaute Bürofläche im 4. Obergeschoss<br><sub>Büro-/Gewerbefläche</sub> | CHF 467<br><sub>CHF 160/m²/Jahr netto → 35 m² ≈ CHF 467 + NK ca. CHF 102</sub> | 35 | 1.9 | sofort | Apleona Schweiz AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86528096/submit/) | [Inserat](https://flatfox.ch/de/86528096/) |
+| ⬜ offen · 🔌 offline | **Schlachthofstrasse 19, 8406 Winterthur**<br>Bereit für Ihren Neustart ! Ausgebaute Bürofläche im 4. Obergeschoss<br><sub>Büro-/Gewerbefläche</sub> | CHF 467<br><sub>CHF 160/m²/Jahr netto → 35 m² ≈ CHF 467 + NK ca. CHF 102</sub> | 35 | 1.9 | sofort | Apleona Schweiz AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86528096/submit/) | [Inserat](https://flatfox.ch/de/86528096/) |
 | ⬜ offen | **Katharina Sulzer Platz 6, 8400 Winterthur**<br>Lagerfläche in der Stadt<br><sub>Lager – nicht für Musik, kein Wasser/WC</sub> | CHF 604 | 74 | 0.9 | 2026-12-01 | Wincasa AG / Kranbahn (Inserat ohne Firmenname)<br>[Kontaktformular](https://flatfox.ch/de/listing/86016248/submit/) | [Inserat](https://flatfox.ch/de/86016248/) |
 
 ## Nur über Suchmaschine gefunden (Homegate / ImmoScout24 / Comparis)

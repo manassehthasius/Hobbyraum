@@ -527,7 +527,9 @@
    "hinweise": "Ab 35 m² im 4. OG, Lift, Nasszellen gemeinsam. Eher teuer.",
    "frage": "Ist die kleinste Fläche (35 m²) im 4. OG an der Schlachthofstrasse 19 noch frei, und wäre auch eine Nutzung als Werk-/Bastelraum möglich?",
    "publiziert": "2026-11-09",
-   "entdeckt": "2026-11-13T18:00:00+00:00"
+   "entdeckt": "2026-11-13T18:00:00+00:00",
+   "offline": true,
+   "offline_seit": "2026-12-03T12:55:05+00:00"
   },
   {
    "id": "homegate:dialogplatz10",
