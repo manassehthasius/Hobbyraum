@@ -1039,7 +1039,9 @@
    "nutzung": null,
    "hinweise": "Ab sofort oder nach Vereinbarung vermieten wir diesen Lagerraum in Effretikon.   \n  \nKonnten wir Ihr Interesse wecken? Dann freuen wir uns auf Ihre Kontaktaufnahme.   \n  \nBesichtigungen, Fragen und Bewerbungen:   \nhttps://robinreal.ai/suchen/6ac3926a4380ff9d69c38f32?s=h",
    "frage": "Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.",
-   "publiziert": "2026-10-06"
+   "publiziert": "2026-10-06",
+   "offline": true,
+   "offline_seit": "2026-12-04T11:39:35+00:00"
   },
   {
    "id": "flatfox:86470481",
