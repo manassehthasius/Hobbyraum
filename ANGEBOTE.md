@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**48 Angebote** (35 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**49 Angebote** (36 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -38,6 +38,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | ⬜ offen · 🔌 offline | **Rudolf-Diesel-Strasse 28, 8404 Winterthur**<br>Attraktive Bürofläche im Grüze-Quartier – Nachmieter gesucht 🏢✨<br><sub>Büro – Inserat nennt ausdrücklich auch «Hobbyraum/Arbeitsatelier»</sub> | CHF 485 | 21 | 3.2 | 2027-01-01 | Privat (Nachmieter gesucht)<br>[Kontaktformular](https://flatfox.ch/de/listing/86467669/submit/) | [Inserat](https://flatfox.ch/de/86467669/) |
 | 🆕 neu · 🔌 offline | **Steinberggasse 26, 8400 Winterthur**<br>Charmanter Büroraum an bester Altstadtlage<br><sub></sub> | CHF 550 | 11 | 1.0 | 2027-04-01 | BODAG Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86470481/submit/) | [Inserat](https://flatfox.ch/de/86470481/) |
 | ⬜ offen | **Zürcherstrasse 320, 8406 Winterthur**<br>Büroraum 216 im Gewerbehaus Passant (House of Sounds)<br><sub>Gewerbehaus für Musiker, Werkstätten, Ateliers – Hobby-/Kreativnutzung üblich</sub> | CHF 572<br><sub>CHF 571.85 brutto inkl. NK und MWST</sub> | 22 | 3.3 | frei (laut Website) | Fischer AG Immobilienmanagement<br>Sascha Gut<br>☎ 044 291 91 10<br>✉ sascha.gut@fischer97.ch | [Inserat](https://passant.ch/) |
+| 🆕 neu | **Roggenweg 20, 8405 Winterthur**<br>Atelier zu vermietem<br><sub></sub> | CHF 577 | 41 | 4.3 | 2027-06-01 | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86614563/submit/) | [Inserat](https://flatfox.ch/de/86614563/) |
 | 🆕 neu · 🔌 offline | **Römerstrasse 95, 8404 Winterthur**<br>Büroräume in Wohnliegenschaft zu vermieten<br><sub></sub> | CHF 600 | 30 | 2.2 | nach Vereinbarung | Auwiesen Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86551811/submit/) | [Inserat](https://flatfox.ch/de/86551811/) |
 | ⬜ offen | **Grenzstrasse 13, 8406 Winterthur (Töss)**<br>Atelier/Büro/Therapieraum (Soussol, viel Tageslicht)<br><sub>Atelier (nur ruhige Tätigkeiten)</sub> | CHF 678<br><sub>CHF 678 inkl. NK; Genossenschaftsanteil CHF 2'000 (statt Depot)</sub> | 50 | 1.6 | 01.02.2027 oder früher n.V. | Gesewo (Genossenschaft für selbstverwaltetes Wohnen)<br>☎ 052 242 05 38<br>✉ grenzstrasse@gesewo.ch | [Inserat](https://www.gesewo.ch/details-91/grenzstrasse-atelier-zu-vermieten.html) |
 
@@ -157,6 +158,13 @@ Der Raum eignet sich ideal als kleines Büro oder als Behandlungsraum für Diens
   
 Die attraktive Lage mitten
 - **Zürcherstrasse 320, 8406 Winterthur** – Im selben Haus werden auch Musikübungsräume vermietet (Flatfox-Inserat ab ca. CHF 542 inkl. NK). Restaurant, WC, Parkplätze (CHF 75.40) vorhanden. [Link 2](https://flatfox.ch/de/1233382/)
+- **Roggenweg 20, 8405 Winterthur** – Atelier am Standort: Roggenweg 20, 8405 Winterthur   
+  
+-Ca. m2 40.6   
+  
+  
+Sie haben das Objekt bereits besichtigt und möchten sich darauf bewerben? Hier gelangen Sie zur Onlinebewerbung:   
+https://www.mywincasa.ch/candidate/entry/01146.01.5012
 - **Römerstrasse 95, 8404 Winterthur** – Suchen Sie ein Büro an idealer Lage in Oberwinterthur? Per sofort oder nach Vereinbarung vermieten wir flexible Büroräumlichkeiten an der Römerstrasse 95 in Oberwinterthur.  
   
 **Zur Mietfläche:**  
