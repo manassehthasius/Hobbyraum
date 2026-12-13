@@ -1097,7 +1097,9 @@
    "nutzung": null,
    "hinweise": null,
    "frage": "Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.",
-   "publiziert": "2026-11-18"
+   "publiziert": "2026-11-18",
+   "offline": true,
+   "offline_seit": "2026-12-13T16:37:25+00:00"
   },
   {
    "id": "flatfox:86551811",
