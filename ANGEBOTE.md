@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**50 Angebote** (37 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**51 Angebote** (38 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -42,6 +42,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | 🆕 neu | **Roggenweg 20, 8405 Winterthur**<br>Atelier zu vermietem<br><sub></sub> | CHF 577 | 41 | 4.3 | 2027-06-01 | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86614563/submit/) | [Inserat](https://flatfox.ch/de/86614563/) |
 | 🆕 neu · 🔌 offline | **Römerstrasse 95, 8404 Winterthur**<br>Büroräume in Wohnliegenschaft zu vermieten<br><sub></sub> | CHF 600 | 30 | 2.2 | nach Vereinbarung | Auwiesen Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86551811/submit/) | [Inserat](https://flatfox.ch/de/86551811/) |
 | ⬜ offen | **Grenzstrasse 13, 8406 Winterthur (Töss)**<br>Atelier/Büro/Therapieraum (Soussol, viel Tageslicht)<br><sub>Atelier (nur ruhige Tätigkeiten)</sub> | CHF 678<br><sub>CHF 678 inkl. NK; Genossenschaftsanteil CHF 2'000 (statt Depot)</sub> | 50 | 1.6 | 01.02.2027 oder früher n.V. | Gesewo (Genossenschaft für selbstverwaltetes Wohnen)<br>☎ 052 242 05 38<br>✉ grenzstrasse@gesewo.ch | [Inserat](https://www.gesewo.ch/details-91/grenzstrasse-atelier-zu-vermieten.html) |
+| 🆕 neu | **Zürcherstrasse 137, 8406 Winterthur**<br>So viel Raum, wie Ihr Business braucht – von 75 bis 570 m2<br><sub></sub> | auf Anfrage | 80 | 1.9 | nach Vereinbarung | Auwiesen Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86641706/submit/) | [Inserat](https://flatfox.ch/de/86641706/) |
 
 ## Laut Inserat «nur Lager» – Hobbynutzung anfragen
 
@@ -184,6 +185,18 @@ https://www.mywincasa.ch/candidate/entry/01146.01.5012
 
 Zwei Ausse
 - **Grenzstrasse 13, 8406 Winterthur (Töss)** – Hauptraum ca. 35 m² + Eingang 7 m² + Bad mit WC/Dusche 8 m², Küchenzeile, eigener Zugang. Bis April 2027 Gerüst. Teurer, aber vollwertiges Atelier.
+- **Zürcherstrasse 137, 8406 Winterthur** – An der Zürcherstrasse 137 in Winterthur erwartet Sie ein repräsentativer Geschäftsstandort mit flexibel kombinierbaren Büro- und Gewerbeflächen von ca. 75 m2 bis insgesamt 570 m2.  
+  
+**Verfügbare Mietflächen:**  
+
+*   4.OG: ca. 80 m2
+*   3.OG: ca. 80 m2
+*   2.OG: ca. 80 m2
+*   1.OG: ca. 80 m2
+*   EG: ca. 75 m2
+*   Zusätzliche Lagerflächen in den Untergeschossen
+
+Die Flächen können stockwerkweise
 - **Stadlerstrasse 115, 8404 Winterthur** – 19 m² im UG eines MFH, Lift. CHF 200.
 - **Neuwiesenstrasse 20, 8400 Winterthur** – Gleiche Liegenschaft, 5 Inserate (zusammengefasst, Duplikate entfernt). Personen- und Warenlift. [Link 2](https://flatfox.ch/de/86488423/) · [Link 3](https://flatfox.ch/de/86538483/) · [Link 4](https://flatfox.ch/de/86335041/) · [Link 5](https://flatfox.ch/de/86530113/)
 - **Bankstrasse 8, 12, 8400 Winterthur** – Ca. 15 m² im 3. OG des Einkaufszentrums «Am Stadtgarten». CHF 259 netto + 25 NK. Besichtigung nur schriftlich über Kontaktformular.
