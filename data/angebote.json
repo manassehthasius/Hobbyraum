@@ -803,7 +803,9 @@
    "nutzung": "Lagerraum – Hobbynutzung anfragen",
    "hinweise": "Areal zwischen Sulzer-Hochhaus, Neuwiesen und Kesselhaus, 5 Gehminuten vom HB. Lift, Warenlift, Rampe, Parkplätze. Sehr günstig, aber als Lager ausgeschrieben.",
    "frage": "Auf maison.work habe ich gesehen, dass Sie beim Bahnhof Winterthur kleine Lagerräume vermieten, zum Beispiel 9 m² an der Schützenstrasse 3 oder 15 m² an der Zürcherstrasse 12. Wäre in einem dieser Räume auch eine ruhige Nutzung als Bastelraum erlaubt? Gibt es dort Strom?",
-   "publiziert": null
+   "publiziert": null,
+   "offline": true,
+   "offline_seit": "2026-12-18T20:29:29+00:00"
   },
   {
    "id": "storabble:7333",
@@ -1233,7 +1235,9 @@
    "nutzung": null,
    "hinweise": "\\- Bastelraum in Wohnüberbauung   \n\\- Strom vorhanden",
    "frage": "Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.",
-   "publiziert": "2026-11-27"
+   "publiziert": "2026-11-27",
+   "offline": true,
+   "offline_seit": "2026-12-18T20:29:29+00:00"
   },
   {
    "id": "flatfox:86486629",
