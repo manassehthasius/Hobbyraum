@@ -579,6 +579,30 @@ Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
 [E-Mail-Adresse]
 ```
 
+## 🆕 neu · 8400 Winterthur · CHF 250
+
+**Kanal:** [Kontaktformular](https://flatfox.ch/de/listing/86658164/submit/)
+
+**Betreff:** Anfrage Hobby-/Bastelraum – 8400 Winterthur
+
+```text
+Guten Tag
+
+Auf Flatfox habe ich Ihr Angebot «Gewerbe-, Atelier- und Verkaufsfläche zur Mitnutzung in der Winterthurer Altstadt» (8400 Winterthur) gesehen.
+
+Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.
+
+Kurz zu mir: Ich wohne in Winterthur ganz in der Nähe und suche einen kleinen Raum für [mein Hobby, z. B. Modellbau / Basteln / Holzarbeiten]. Die Nutzung wäre ruhig – kein Gewerbe, kein Publikumsverkehr, keine lauten Maschinen und keine Übernachtungen. Ich bin zuverlässig und zahle pünktlich; einen aktuellen Betreibungsregisterauszug lege ich gerne bei.
+
+Für eine Besichtigung bin ich zeitlich flexibel. Mietbeginn wäre bei mir so bald wie möglich.
+
+Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
+
+[Vorname Nachname]
+[Telefonnummer]
+[E-Mail-Adresse]
+```
+
 ## 🆕 neu · In Wannen 18, 8406 Winterthur · CHF 260
 
 **Kanal:** [Kontaktformular](https://flatfox.ch/de/listing/86554261/submit/)
@@ -661,6 +685,30 @@ Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
 Guten Tag
 
 Auf Flatfox habe ich Ihr Angebot «Helles Büro» (Schlachthofstrasse 8, 8406 Winterthur) gesehen.
+
+Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.
+
+Kurz zu mir: Ich wohne in Winterthur ganz in der Nähe und suche einen kleinen Raum für [mein Hobby, z. B. Modellbau / Basteln / Holzarbeiten]. Die Nutzung wäre ruhig – kein Gewerbe, kein Publikumsverkehr, keine lauten Maschinen und keine Übernachtungen. Ich bin zuverlässig und zahle pünktlich; einen aktuellen Betreibungsregisterauszug lege ich gerne bei.
+
+Für eine Besichtigung bin ich zeitlich flexibel. Mietbeginn wäre bei mir so bald wie möglich.
+
+Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
+
+[Vorname Nachname]
+[Telefonnummer]
+[E-Mail-Adresse]
+```
+
+## 🆕 neu · 8400 Winterthur · CHF 450
+
+**Kanal:** [Kontaktformular](https://flatfox.ch/de/listing/86658161/submit/)
+
+**Betreff:** Anfrage Hobby-/Bastelraum – 8400 Winterthur
+
+```text
+Guten Tag
+
+Auf Flatfox habe ich Ihr Angebot «Gewerbe-, Atelier- und Verkaufsfläche zur Mitnutzung in der Winterthurer Altstadt» (8400 Winterthur) gesehen.
 
 Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.
 

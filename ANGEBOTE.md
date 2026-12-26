@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**52 Angebote** (39 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**54 Angebote** (41 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -33,10 +33,12 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | ⬜ offen · 🔌 offline | **Alte Winterthurerstrasse 210, 8309 Nürensdorf**<br>Zusätzlicher Stauraum in Nürensdorf - Hobbyraum zu vermieten<br><sub>Hobbyraum (ausdrücklich), «ideal als Stauraum»</sub> | CHF 170 | 11 | 6.5 | sofort | Madeleine Kobelt Immobilien AG<br>☎ 044 833 63 27<br>[Kontaktformular](https://flatfox.ch/de/listing/86482615/submit/) | [Inserat](https://flatfox.ch/de/86482615/) |
 | 🆕 neu · 🔌 offline | **Illnauerstrasse 35, 8307 Effretikon**<br>Lagerraum in Effretikon zu vermieten<br><sub></sub> | CHF 210 | 26 | 8.9 | sofort | CSL Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86423264/submit/) | [Inserat](https://flatfox.ch/de/86423264/) |
 | 🆕 neu | **Mühlestrasse 5, 8400 Winterthur**<br>Platz in Zweierbüro in Winterthur<br><sub></sub> | CHF 240 | ? | 1.3 | sofort | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86567437/submit/) | [Inserat](https://flatfox.ch/de/86567437/) |
+| 🆕 neu | **8400 Winterthur**<br>Gewerbe-, Atelier- und Verkaufsfläche zur Mitnutzung in der Winterthurer Altstadt<br><sub></sub> | CHF 250 | 70 | 2.3 | nach Vereinbarung | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86658164/submit/) | [Inserat](https://flatfox.ch/de/86658164/) |
 | 🆕 neu · 🔌 offline | **In Wannen 18, 8406 Winterthur**<br>Büro/Abstell-/Bastelraum<br><sub></sub> | CHF 260 | ? | 3.1 | 2026-11-27 | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86554261/submit/) | [Inserat](https://flatfox.ch/de/86554261/) |
 | 🆕 neu | **Tannenstrasse 98, 8424 Embrach**<br>Lager in Embrach zu vermieten<br><sub></sub> | CHF 260 | 16 | 9.7 | nach Vereinbarung | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86658245/submit/) | [Inserat](https://flatfox.ch/de/86658245/) |
 | 🆕 neu | **Feldistrasse 13, 8479 Altikon**<br>Bastelraum im Dachgeschoss<br><sub></sub> | CHF 298 | 23 | 9.0 | sofort | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86564457/submit/) | [Inserat](https://flatfox.ch/de/86564457/) |
 | 🆕 neu | **Schlachthofstrasse 8, 8406 Winterthur**<br>Helles Büro<br><sub></sub> | CHF 345 | 16 | 1.8 | nach Vereinbarung | A. Güntensperger AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86486629/submit/) | [Inserat](https://flatfox.ch/de/86486629/) |
+| 🆕 neu | **8400 Winterthur**<br>Gewerbe-, Atelier- und Verkaufsfläche zur Mitnutzung in der Winterthurer Altstadt<br><sub></sub> | CHF 450 | 70 | 2.3 | 2027-06-01 | Privat<br>[Kontaktformular](https://flatfox.ch/de/listing/86658161/submit/) | [Inserat](https://flatfox.ch/de/86658161/) |
 | ⬜ offen · 🔌 offline | **Rudolf-Diesel-Strasse 28, 8404 Winterthur**<br>Attraktive Bürofläche im Grüze-Quartier – Nachmieter gesucht 🏢✨<br><sub>Büro – Inserat nennt ausdrücklich auch «Hobbyraum/Arbeitsatelier»</sub> | CHF 485 | 21 | 3.2 | 2027-01-01 | Privat (Nachmieter gesucht)<br>[Kontaktformular](https://flatfox.ch/de/listing/86467669/submit/) | [Inserat](https://flatfox.ch/de/86467669/) |
 | 🆕 neu · 🔌 offline | **Steinberggasse 26, 8400 Winterthur**<br>Charmanter Büroraum an bester Altstadtlage<br><sub></sub> | CHF 550 | 11 | 1.0 | 2027-04-01 | BODAG Immobilien AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86470481/submit/) | [Inserat](https://flatfox.ch/de/86470481/) |
 | ⬜ offen | **Zürcherstrasse 320, 8406 Winterthur**<br>Büroraum 216 im Gewerbehaus Passant (House of Sounds)<br><sub>Gewerbehaus für Musiker, Werkstätten, Ateliers – Hobby-/Kreativnutzung üblich</sub> | CHF 572<br><sub>CHF 571.85 brutto inkl. NK und MWST</sub> | 22 | 3.3 | frei (laut Website) | Fischer AG Immobilienmanagement<br>Sascha Gut<br>☎ 044 291 91 10<br>✉ sascha.gut@fischer97.ch | [Inserat](https://passant.ch/) |
@@ -148,6 +150,9 @@ Konnten wir Ihr Interesse wecken? Dann freuen wir uns auf Ihre Kontaktaufnahme.
 Besichtigungen, Fragen und Bewerbungen:   
 https://robinreal.ai/suchen/6ac3926a4380ff9d69c38f32?s=h
 - **Mühlestrasse 5, 8400 Winterthur** – **Günstiger Arbeitsplatz in kreativer Bürogemeinschaft (Kommunikation, Architektur, Coaching) direkt neben der Winterthurer Altstadt.**
+- **8400 Winterthur** – **Raum für dein Unternehmen – mitten in der Winterthurer Altstadt**  
+Ab Sommer 2027 entsteht am Unteren Graben 11 ein gemeinschaftlich genutzter Arbeits-, Gewerbe- und Begegnungsort. Wir suchen weitere kleinere Unternehmen, Selbstständige und lokale Labels, die hier arbeiten, produzieren, Dienstleistungen anbieten oder ihre Produkte verkaufen möchten.  
+Die bisherigen Räumlichkeiten von Eglisport
 - **Tannenstrasse 98, 8424 Embrach** – Nachmieter gesucht für Lager in Embrach, ab sofort oder nach Vereinbarung:  
   
 \- Grösse: ca. 3 x 5 Meter  
@@ -168,6 +173,9 @@ Teeküche und Toiletten zur Mitbenutzung.
 Die Büro- und Gewerbeliegenschaft befindet sich zwischen Winterthur-Töss und Wülflingen, Nähe Autobahnanschluss sowie öffentlichen Verkehrsmitteln.   
   
 Gerne zeigen wir Ihnen die attraktive Räumlichkeit per
+- **8400 Winterthur** – **Raum für dein Unternehmen – mitten in der Winterthurer Altstadt**  
+Ab Sommer 2027 entsteht am Unteren Graben 11 ein gemeinschaftlich genutzter Arbeits-, Gewerbe- und Begegnungsort. Wir suchen weitere kleinere Unternehmen, Selbstständige und lokale Labels, die hier arbeiten, produzieren, Dienstleistungen anbieten oder ihre Produkte verkaufen möchten.  
+Die bisherigen Räumlichkeiten von Eglisport
 - **Rudolf-Diesel-Strasse 28, 8404 Winterthur** – 21 m² im 1. OG mit grosser Fensterfront, Lift. CHF 400 netto + 85 NK = 485; Aussenparkplatz optional CHF 70.
 - **Steinberggasse 26, 8400 Winterthur** – Per 1. April 2027 vermieten wir einen einfachen, aber charmanten Büroraum an bester Lage in der Altstadt.  
   
