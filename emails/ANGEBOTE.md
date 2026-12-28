@@ -315,6 +315,30 @@ Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
 [E-Mail-Adresse]
 ```
 
+## 🆕 neu · Im Seewadel 1, 8309 Nürensdorf · CHF 120
+
+**Kanal:** [Kontaktformular](https://flatfox.ch/de/listing/86654778/submit/)
+
+**Betreff:** Anfrage Hobby-/Bastelraum – Im Seewadel 1
+
+```text
+Guten Tag
+
+Auf Flatfox habe ich Ihr Angebot «Kleiner, praktischer Bastelraum per sofort zu vermieten» (Im Seewadel 1, 8309 Nürensdorf) gesehen.
+
+Ist dieser Raum noch verfügbar, und wäre eine ruhige Hobbynutzung möglich? Gerne würde ich ihn besichtigen.
+
+Kurz zu mir: Ich wohne in Winterthur ganz in der Nähe und suche einen kleinen Raum für [mein Hobby, z. B. Modellbau / Basteln / Holzarbeiten]. Die Nutzung wäre ruhig – kein Gewerbe, kein Publikumsverkehr, keine lauten Maschinen und keine Übernachtungen. Ich bin zuverlässig und zahle pünktlich; einen aktuellen Betreibungsregisterauszug lege ich gerne bei.
+
+Für eine Besichtigung bin ich zeitlich flexibel. Mietbeginn wäre bei mir so bald wie möglich.
+
+Vielen Dank für Ihre Rückmeldung und freundliche Grüsse
+
+[Vorname Nachname]
+[Telefonnummer]
+[E-Mail-Adresse]
+```
+
 ## 🆕 neu · Holzlegistr. 24, 8408 Winterthur · CHF 135
 
 **Kanal:** [Kontaktformular](https://flatfox.ch/de/listing/86587996/submit/)

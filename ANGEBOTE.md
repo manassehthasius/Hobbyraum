@@ -2,7 +2,7 @@
 
 Stand: **2026-11-13** · Distanzen = Luftlinie ab Startpunkt Winterthur-Neuwiesen/Lind · Preise = Monatsmiete brutto inkl. NK, soweit bekannt.
 
-**54 Angebote** (41 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
+**55 Angebote** (42 live verifiziert, 13 nur über Suchmaschine gefunden) · Status-Legende: ⬜ offen · 🆕 neu · 📨 kontaktiert · 💬 Antwort erhalten · 👀 Besichtigung · ✅ zugesagt · ❌ abgesagt · 🚫 vergeben
 
 E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohne Inserat: [`VERWALTUNGEN.md`](VERWALTUNGEN.md)
 
@@ -25,6 +25,7 @@ E-Mail-Entwürfe: [`emails/ANGEBOTE.md`](emails/ANGEBOTE.md) · Verwaltungen ohn
 | 🆕 neu · 🔌 offline | **Wieshofstrasse 85, 8408 Winterthur**<br>Bastelraum<br><sub></sub> | CHF 100 | 12 | 2.5 | sofort | Wohngut GmbH<br>[Kontaktformular](https://flatfox.ch/de/listing/86548133/submit/) | [Inserat](https://flatfox.ch/de/86548133/) |
 | 🆕 neu | **Archhöfe (Büro/ Praxis), 8400 Winterthur**<br>Brauchen Sie mehr Platz?<br><sub></sub> | CHF 120 | 12 | 1.0 | sofort | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/85844696/submit/) | [Inserat](https://flatfox.ch/de/85844696/) |
 | 🆕 neu · 🔌 offline | **Weizackerstr. 6, 8405 Winterthur**<br>beheizter Bastelraum<br><sub></sub> | CHF 120 | 14 | 4.4 | nach Vereinbarung | Migros-Pensionskasse<br>[Kontaktformular](https://flatfox.ch/de/listing/86251563/submit/) | [Inserat](https://flatfox.ch/de/86251563/) |
+| 🆕 neu | **Im Seewadel 1, 8309 Nürensdorf**<br>Kleiner, praktischer Bastelraum per sofort zu vermieten<br><sub></sub> | CHF 120 | ? | 6.6 | sofort | Müller & Schuhmacher AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86654778/submit/) | [Inserat](https://flatfox.ch/de/86654778/) |
 | 🆕 neu · 🔌 offline | **Holzlegistr. 24, 8408 Winterthur**<br>Bastel- Hobbyraum zu vermieten<br><sub></sub> | CHF 135 | 18 | 2.2 | nach Vereinbarung | Wincasa AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86587996/submit/) | [Inserat](https://flatfox.ch/de/86587996/) |
 | 🆕 neu | **St. Gallerstrasse 64, 8352 Elsau**<br>Flexible Lagerräume für jeden Bedarf<br><sub></sub> | CHF 150 | ? | 5.8 | 2027-02-01 | BlatterIMMO AG<br>[Kontaktformular](https://flatfox.ch/de/listing/86606974/submit/) | [Inserat](https://flatfox.ch/de/86606974/) |
 | ⬜ offen · 🔌 offline | **Else-Züblin-Strasse 76, 8404 Winterthur (Neuhegi)**<br>Lagerraum 10.9 m², 24/7 zugänglich<br><sub>Lagerraum mit Steckdosen – Hobbynutzung anfragen</sub> | CHF 155<br><sub>CHF 155 inkl. NK und MWST, Depot CHF 500</sub> | 10.9 | 3.4 | sofort | Allianz Suisse Immobilien AG<br>[Kontaktformular](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) | [Inserat](https://storabble.com/en/listing/10-9m2-lagerraum-winterthur-else-zublin-strasse-76-7333) |
@@ -127,6 +128,11 @@ Der Archhof nahe dem Bahnhof Winterthur ist ein moderner Bau. Darin vermieten wi
 **Mietzins CHF 120.00 / monatlich**   
   
 Für eine Besichtigung können Sie unseren Hauswart, Herr Melchioretto, Tel. 052 233 29 92 kontaktieren. Erreichbar: Montag bis Freitag, 08.00 - 12.00 und 13.00 - 17.00 Uhr.
+- **Im Seewadel 1, 8309 Nürensdorf** – Per sofort vermieten wir, Im Seewadel 1 in Nürensdorf, einen kleinen Bastelraum mit Fenster und eigenem Lavabo.  
+  
+Der Raum bietet vielseitige Nutzungsmöglichkeiten und eignet sich ideal für kreative Tätigkeiten, kleinere handwerkliche Arbeiten oder als Hobbyraum.  
+  
+Haben wir Ihr Interesse geweckt? Wir freuen uns auf Ihre Kontaktaufnahme!
 - **Holzlegistr. 24, 8408 Winterthur** – \- Bastelraum in Wohnüberbauung   
 \- Strom vorhanden
 - **Wülflingerstrasse 172, 8408 Winterthur** – Genaue Inserate-ID nicht eindeutig – in der Comparis-Liste nach «Wülflingerstrasse 172» suchen.
