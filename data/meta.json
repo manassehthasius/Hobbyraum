@@ -1,10 +1,8 @@
 {
- "letzte_pruefung": "2027-01-01T16:03:42+00:00",
+ "letzte_pruefung": "2027-01-01T22:11:49+00:00",
  "letzter_fund": "2026-12-28T09:41:29+00:00",
  "intervall": "alle 30 Minuten",
- "fehler": [
-  "Gesewo: <urlopen error timed out>"
- ],
+ "fehler": [],
  "letzter_lauf": "0 neue(s) Angebot(e)",
  "quellen": [
   "Flatfox",
